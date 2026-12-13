@@ -219,5 +219,6 @@
 {"id":"wayland/dock-layer-shell-segunda-ventana-slint","sid":"80efaae3-7938-481b-ac1d-908bd9f81011","k":"recipe","d":"wayland","imp":8,"t":"Dock layer-shell: segunda ventana Slint y alpha en las esquinas"}
 {"id":"wayland/foco-de-teclado-en-capa-exclusiva","sid":"c6f9efe3-3b5e-414b-91d0-2d258b10e1f8","k":"recipe","d":"wayland","imp":8,"t":"Layer-shell no mueve el teclado solo: el compositor debe enfocar la capa Exclusive"}
 {"id":"wayland/fondo-en-capa-background-retiene-el-buffer","sid":"c0b427f8-6457-44ad-8c75-f9f508cdef7d","k":"recipe","d":"wayland","imp":7,"t":"Fondo layer-shell: capa Background y wl_buffer retenido"}
+{"id":"wayland/pilas-de-baldoza-rect-compartido-y-activo-unico","sid":"a03aa20a-a756-418c-9b1b-f36ba0116862","k":"recipe","d":"wayland","imp":7,"t":"Pilas de baldoza: rect compartido y solo el activo mapeado"}
 {"id":"wayland/ssd-marco-inset-y-prioridad-de-capas","sid":"d30f188c-23fa-46c8-a6ee-dccb0a700cd0","k":"recipe","d":"wayland","imp":7,"t":"Marco SSD: inset del cliente, rect externo para el hit-test y prioridad de layers"}
 {"id":"wayland/wm-gate-clientes-tardios-necesitan-wayland-display","sid":"e61893c1-1c0b-4e20-a30f-7d444ac41bde","k":"recipe","d":"wayland","imp":7,"t":"Gate de WM: un cliente lanzado fuera del -c no ve WAYLAND_DISPLAY"}
