@@ -209,4 +209,5 @@
 {"id":"wayland/socket-de-control-del-wm-en-0600","sid":"7cd3c7b2-de9f-4359-8790-beb45b59cce1","k":"experience","d":"wayland","imp":7,"t":"El socket de control del WM nace con permisos de umask"}
 {"id":"wayland/wm-hot-reload-por-mtime-necesita-debounce","sid":"c211118a-c4b1-45f6-b8f3-52769ab04160","k":"experience","d":"wayland","imp":8,"t":"WM: el hot reload por mtime aplica defaults si el archivo se escribe por partes"}
 {"id":"wayland/wm-rules-por-app-id-se-aplican-en-app-id-changed","sid":"62ca8823-aace-4e0c-ad63-ef7e0c321377","k":"experience","d":"wayland","imp":8,"t":"WM Wayland: la regla por app_id se aplica en app_id_changed, no al crear el toplevel"}
+{"id":"wayland/fondo-en-capa-background-retiene-el-buffer","sid":"c0b427f8-6457-44ad-8c75-f9f508cdef7d","k":"recipe","d":"wayland","imp":7,"t":"Fondo layer-shell: capa Background y wl_buffer retenido"}
 {"id":"wayland/wm-gate-clientes-tardios-necesitan-wayland-display","sid":"e61893c1-1c0b-4e20-a30f-7d444ac41bde","k":"recipe","d":"wayland","imp":7,"t":"Gate de WM: un cliente lanzado fuera del -c no ve WAYLAND_DISPLAY"}
