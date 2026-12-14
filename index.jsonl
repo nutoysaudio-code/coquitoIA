@@ -228,4 +228,5 @@
 {"id":"wayland/pilas-de-baldoza-rect-compartido-y-activo-unico","sid":"a03aa20a-a756-418c-9b1b-f36ba0116862","k":"recipe","d":"wayland","imp":7,"t":"Pilas de baldoza: rect compartido y solo el activo mapeado"}
 {"id":"wayland/ssd-marco-inset-y-prioridad-de-capas","sid":"d30f188c-23fa-46c8-a6ee-dccb0a700cd0","k":"recipe","d":"wayland","imp":7,"t":"Marco SSD: inset del cliente, rect externo para el hit-test y prioridad de layers"}
 {"id":"wayland/tilin-configurable-gap-grilla-y-decoracion","sid":"46c395a8-afea-4404-b95a-6a9376d85ba1","k":"recipe","d":"wayland","imp":6,"t":"Tilin configurable: gap, grilla, snap y decoracion desde el TOML"}
+{"id":"wayland/titulo-de-ventana-en-un-compositor-sin-renderer-de-texto","sid":"8b509e92-52a7-4d11-ae1a-4e3ff9f88b81","k":"recipe","d":"wayland","imp":7,"t":"Titulo xdg en un compositor Smithay sin renderer de texto: bitmap 8x8"}
 {"id":"wayland/wm-gate-clientes-tardios-necesitan-wayland-display","sid":"e61893c1-1c0b-4e20-a30f-7d444ac41bde","k":"recipe","d":"wayland","imp":7,"t":"Gate de WM: un cliente lanzado fuera del -c no ve WAYLAND_DISPLAY"}
