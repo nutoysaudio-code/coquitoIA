@@ -44,6 +44,7 @@
 {"id":"binos/reutilizar-el-slot-de-una-app-linux-exige-limpiar-pt-state-y-fds","sid":"a761fda2-c6b9-4074-bb63-79e6ba914f22","k":"doctrine","d":"binos","imp":8,"t":"BinOS: reutilizar el slot de una app Linux exige limpiar pt_state y fds"}
 {"id":"binos/a6a-tmp-escribible-en-ramfs","sid":"327359d0-6c94-4e9a-a4ac-f90e965a3a2d","k":"experience","d":"binos","imp":8,"t":"BinOS A6a: /tmp escribible en RAMFS con create/write"}
 {"id":"binos/a6b1-mkdir-y-trunc-en-ramfs","sid":"a44df8d1-4207-4119-af53-13ddf7fd2963","k":"experience","d":"binos","imp":7,"t":"BinOS A6b-1: mkdir y O_TRUNC en RAMFS"}
+{"id":"binos/af-unix-socketpair-y-scm-rights","sid":"ca8e52fa-7bc7-4f7e-8c95-f7d24d0a34c5","k":"experience","d":"binos","imp":8,"t":"BinOS: AF_UNIX, socketpair y SCM_RIGHTS de memfd"}
 {"id":"binos/backspace-y-control-chars-en-la-tty-linux","sid":"e0b103ce-791e-4377-be77-3e025d13a1f3","k":"experience","d":"binos","imp":7,"t":"BinOS: Backspace se intercepta antes de la tty Linux; Tab/Esc/Ctrl se filtraban"}
 {"id":"binos/binfs-leer-campos-de-32-bits-con-load-de-64-corrompe-el-siguiente","sid":"33abc3dc-eef1-4eb8-92ad-df6883f906bd","k":"experience","d":"binos","imp":7,"t":"BinFS: leer un campo de 32 bits con load de 64 se lleva el campo siguiente"}
 {"id":"binos/consola-sin-wrap-escribe-en-la-fila-siguiente-y-el-prompt-la-pisa","sid":"bf6fa843-f2c2-479e-adb2-2e570087cd98","k":"experience","d":"binos","imp":7,"t":"Consola sin wrap: una linea larga escribe en la fila siguiente y el prompt la pisa"}
