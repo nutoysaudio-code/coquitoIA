@@ -50,6 +50,7 @@
 {"id":"binos/consola-sin-wrap-escribe-en-la-fila-siguiente-y-el-prompt-la-pisa","sid":"bf6fa843-f2c2-479e-adb2-2e570087cd98","k":"experience","d":"binos","imp":7,"t":"Consola sin wrap: una linea larga escribe en la fila siguiente y el prompt la pisa"}
 {"id":"binos/consola-vga-kputc-lf-cr-y-scroll-40","sid":"64786271-497a-433b-bbee-fed0f833de0b","k":"experience","d":"binos","imp":7,"t":"BinOS: kputc debe interpretar LF/CR y scrollear a 40 filas"}
 {"id":"binos/consola-vga-y-serial-comparten-registro-el-serial-recibio-filas","sid":"435a63af-5b13-4d41-ba6b-131884f9321d","k":"experience","d":"binos","imp":8,"t":"Consola VGA+serial: el serial recibio numeros de fila por un registro compartido"}
+{"id":"binos/drm-kms-minimo-en-card0","sid":"76a2433a-2e14-46db-b279-6a11be1e23da","k":"experience","d":"binos","imp":8,"t":"BinOS: DRM/KMS minimo en /dev/dri/card0"}
 {"id":"binos/el-fallback-de-syscalls-no-puede-pisar-rax","sid":"c221f105-1211-4f90-8dba-8883e5249afc","k":"experience","d":"binos","imp":7,"t":"BinOS: el fallback de syscalls no puede pisar rax (lleva el numero)"}
 {"id":"binos/epoll-eventfd-timerfd-en-el-modulo","sid":"02589574-f57b-4b51-96b5-839a057e40c6","k":"experience","d":"binos","imp":8,"t":"BinOS: epoll/eventfd/timerfd en linux.mod sobre poll_one"}
 {"id":"binos/excepciones-x86-64-frame-normalizado-e-ist-para-df","sid":"4a72af9e-db16-48cc-9bf1-330fc38b2f50","k":"experience","d":"binos","imp":9,"t":"Excepciones x86-64: solo algunas empujan error code y #DF necesita IST"}
