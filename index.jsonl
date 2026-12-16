@@ -56,6 +56,7 @@
 {"id":"binos/excepciones-x86-64-frame-normalizado-e-ist-para-df","sid":"4a72af9e-db16-48cc-9bf1-330fc38b2f50","k":"experience","d":"binos","imp":9,"t":"Excepciones x86-64: solo algunas empujan error code y #DF necesita IST"}
 {"id":"binos/f0-smithay-drm-ruta-software","sid":"e340a3fe-126e-454d-b468-2ed3b9366c23","k":"experience","d":"binos","imp":8,"t":"BinOS F0: Smithay legacy exige plano primario y DrmCompositor PRIME; ir a software"}
 {"id":"binos/f1-rootfs-glibc-multilib-y-arranque-de-binos-wm","sid":"b2630d70-ba13-47b3-9688-ee0c8ee0fe15","k":"experience","d":"binos","imp":8,"t":"BinOS F1: rootfs glibc, region de imagen big y binos-wm hasta el socket Wayland"}
+{"id":"binos/f2-f4-drm-eventos-wm-software-y-weston-en-binos","sid":"919e081a-b078-430f-a335-8f14d195d7ca","k":"experience","d":"binos","imp":9,"t":"BinOS F2-F4: DRM page-flip events, binos-wm software con Pixman y weston-simple-shm"}
 {"id":"binos/framebuffer-en-qemu-por-ramfb-fwcfg-todo-big-endian","sid":"67e6b0df-a726-4070-9771-ade00ebda699","k":"experience","d":"binos","imp":8,"t":"Framebuffer en QEMU con -device ramfb: fw_cfg, todo big-endian y DMA de 32 bits"}
 {"id":"binos/fuente-lcd-ttglyphpen-cubicas-y-hmtx-lsb-cero-desalinea","sid":"77d4edd6-8697-4858-8b98-0c45680887ac","k":"experience","d":"binos","imp":7,"t":"BinOS LCD: TTGlyphPen emite cubicas y hmtx con lsb=0 desalinea los glifos"}
 {"id":"binos/gfx-rrect-radio-chico","sid":"93931805-4ca5-4665-b09e-8af45eabbdef","k":"experience","d":"binos","imp":8,"t":"BinOS: gfx_rrect con 10x10 y radio 5 produce #UD"}
