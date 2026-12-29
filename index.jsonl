@@ -53,6 +53,7 @@
 {"id":"binos/drm-kms-minimo-en-card0","sid":"76a2433a-2e14-46db-b279-6a11be1e23da","k":"experience","d":"binos","imp":8,"t":"BinOS: DRM/KMS minimo en /dev/dri/card0"}
 {"id":"binos/el-fallback-de-syscalls-no-puede-pisar-rax","sid":"c221f105-1211-4f90-8dba-8883e5249afc","k":"experience","d":"binos","imp":7,"t":"BinOS: el fallback de syscalls no puede pisar rax (lleva el numero)"}
 {"id":"binos/epoll-eventfd-timerfd-en-el-modulo","sid":"02589574-f57b-4b51-96b5-839a057e40c6","k":"experience","d":"binos","imp":8,"t":"BinOS: epoll/eventfd/timerfd en linux.mod sobre poll_one"}
+{"id":"binos/escalar-slots-7-a-12-exige-initrd-reservado-y-pools","sid":"0d55d9f1-ffef-481c-82fb-879f4ada3049","k":"experience","d":"binos","imp":9,"t":"BinOS: escalar de 7 a 12 slots exige reservar el initrd y ampliar pools"}
 {"id":"binos/excepciones-x86-64-frame-normalizado-e-ist-para-df","sid":"4a72af9e-db16-48cc-9bf1-330fc38b2f50","k":"experience","d":"binos","imp":9,"t":"Excepciones x86-64: solo algunas empujan error code y #DF necesita IST"}
 {"id":"binos/f0-smithay-drm-ruta-software","sid":"e340a3fe-126e-454d-b468-2ed3b9366c23","k":"experience","d":"binos","imp":8,"t":"BinOS F0: Smithay legacy exige plano primario y DrmCompositor PRIME; ir a software"}
 {"id":"binos/f1-rootfs-glibc-multilib-y-arranque-de-binos-wm","sid":"b2630d70-ba13-47b3-9688-ee0c8ee0fe15","k":"experience","d":"binos","imp":8,"t":"BinOS F1: rootfs glibc, region de imagen big y binos-wm hasta el socket Wayland"}
